@@ -2,17 +2,23 @@
 
 ## 今日壁纸
 
-**瓦莱塔的黎明** (2026-12-02)
+**让野外的斑点身影长存** (2026-12-04)
 
-![瓦莱塔的黎明](https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![让野外的斑点身影长存](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-[瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)](https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn)
+[雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)](https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E7%8C%8E%E8%B1%B9%E6%97%A5&form=hpcapt&mkt=zh-cn)
 
-🔗 <a href="https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
+🔗 <a href="https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
 
-## 2026-12 月壁纸 (2 张)
+## 2026-12 月壁纸 (3 张)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+<div style="text-align: center;">
+<img src="https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="瓦莱塔的黎明" style="width: 100%; border-radius: 8px;">
+<p><strong>2026-12-02</strong> <a href="https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K</a></p>
+<p>瓦莱塔的黎明</p>
+</div>
 
 <div style="text-align: center;">
 <img src="https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="帝企鹅的家园" style="width: 100%; border-radius: 8px;">
