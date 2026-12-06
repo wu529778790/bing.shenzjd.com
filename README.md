@@ -2,17 +2,23 @@
 
 ## 今日壁纸
 
-**童话般的全景** (2026-12-06)
+**冬日的静谧雪境** (2026-12-07)
 
-![童话般的全景](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![冬日的静谧雪境](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-[俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)](https://www.bing.com/search?q=%E6%B8%94%E4%BA%BA%E5%A0%A1&form=hpcapt&mkt=zh-cn)
+[喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)](https://www.bing.com/search?q=%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94&form=hpcapt&mkt=zh-cn)
 
-🔗 <a href="https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
+🔗 <a href="https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
 
-## 2026-12 月壁纸 (5 张)
+## 2026-12 月壁纸 (6 张)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+<div style="text-align: center;">
+<img src="https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="童话般的全景" style="width: 100%; border-radius: 8px;">
+<p><strong>2026-12-06</strong> <a href="https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K</a></p>
+<p>童话般的全景</p>
+</div>
 
 <div style="text-align: center;">
 <img src="https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="水岸边的生命" style="width: 100%; border-radius: 8px;">
