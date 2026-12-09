@@ -2,17 +2,23 @@
 
 ## 今日壁纸
 
-**北极光之舞** (2026-12-08)
+**历史的金色光芒** (2026-12-09)
 
-![北极光之舞](https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![历史的金色光芒](https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-[北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)](https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn)
+[阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)](https://www.bing.com/search?q=%E9%98%BF%E6%B3%A2%E7%BD%97%E7%A5%9E%E5%BA%99+%E5%AE%89%E5%A1%94%E5%88%A9%E4%BA%9A&form=hpcapt&mkt=zh-cn)
 
-🔗 <a href="https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
+🔗 <a href="https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
 
-## 2026-12 月壁纸 (7 张)
+## 2026-12 月壁纸 (8 张)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+<div style="text-align: center;">
+<img src="https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="北极光之舞" style="width: 100%; border-radius: 8px;">
+<p><strong>2026-12-08</strong> <a href="https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K</a></p>
+<p>北极光之舞</p>
+</div>
 
 <div style="text-align: center;">
 <img src="https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="冬日的静谧雪境" style="width: 100%; border-radius: 8px;">
