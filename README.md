@@ -2,17 +2,23 @@
 
 ## 今日壁纸
 
-**历史的金色光芒** (2026-12-09)
+**荒野的呼吸** (2026-12-10)
 
-![历史的金色光芒](https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![荒野的呼吸](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-[阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)](https://www.bing.com/search?q=%E9%98%BF%E6%B3%A2%E7%BD%97%E7%A5%9E%E5%BA%99+%E5%AE%89%E5%A1%94%E5%88%A9%E4%BA%9A&form=hpcapt&mkt=zh-cn)
+[黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)](https://www.bing.com/search?q=%E9%BB%87%E9%B9%BF&form=hpcapt&mkt=zh-cn)
 
-🔗 <a href="https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
+🔗 <a href="https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
 
-## 2026-12 月壁纸 (8 张)
+## 2026-12 月壁纸 (9 张)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+<div style="text-align: center;">
+<img src="https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="历史的金色光芒" style="width: 100%; border-radius: 8px;">
+<p><strong>2026-12-09</strong> <a href="https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K</a></p>
+<p>历史的金色光芒</p>
+</div>
 
 <div style="text-align: center;">
 <img src="https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="北极光之舞" style="width: 100%; border-radius: 8px;">
