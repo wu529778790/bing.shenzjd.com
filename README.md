@@ -2,17 +2,23 @@
 
 ## 今日壁纸
 
-**荒野的呼吸** (2026-12-10)
+**礼赞大自然的巨人** (2026-12-11)
 
-![荒野的呼吸](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![礼赞大自然的巨人](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-[黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)](https://www.bing.com/search?q=%E9%BB%87%E9%B9%BF&form=hpcapt&mkt=zh-cn)
+[喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)](https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E5%B1%B1%E5%B2%B3%E6%97%A5&form=hpcapt&mkt=zh-cn)
 
-🔗 <a href="https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
+🔗 <a href="https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
 
-## 2026-12 月壁纸 (9 张)
+## 2026-12 月壁纸 (10 张)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+<div style="text-align: center;">
+<img src="https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="荒野的呼吸" style="width: 100%; border-radius: 8px;">
+<p><strong>2026-12-10</strong> <a href="https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K</a></p>
+<p>荒野的呼吸</p>
+</div>
 
 <div style="text-align: center;">
 <img src="https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="历史的金色光芒" style="width: 100%; border-radius: 8px;">
