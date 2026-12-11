@@ -261,6 +261,8 @@ class BingWallpaperFetcher {
       .lightbox .lb-next{right:8px}
     }
   </style>
+  <!-- 自建 Umami 统计（analytics.shenzjd.com） -->
+  <script defer src="https://analytics.shenzjd.com/script.js" data-website-id="783bdc51-dfd3-4a12-b38c-de7eb9b2f907" data-domains="bing.shenzjd.com"></script>
 </head>
 <body>
   <div class="nav"><a href="/">← 返回首页</a></div>
@@ -429,6 +431,8 @@ class BingWallpaperFetcher {
       .lightbox .lb-next{right:8px}
     }
   </style>
+  <!-- 自建 Umami 统计（analytics.shenzjd.com） -->
+  <script defer src="https://analytics.shenzjd.com/script.js" data-website-id="783bdc51-dfd3-4a12-b38c-de7eb9b2f907" data-domains="bing.shenzjd.com"></script>
 </head>
 <body>
   <div class="hero">
