@@ -2,17 +2,23 @@
 
 ## 今日壁纸
 
-**灵感闪耀的光芒** (2026-12-18)
+**黑白相映的冬天** (2026-12-19)
 
-![灵感闪耀的光芒](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![黑白相映的冬天](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-[韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)](https://www.bing.com/search?q=%E6%84%8F%E5%A4%A7%E5%88%A9%E6%8B%89%E6%96%AF%E4%BD%A9%E9%BD%90%E4%BA%9A%E9%9F%A6%E5%86%85%E9%9B%B7%E6%B8%AF&form=hpcapt&mkt=zh-cn)
+[两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)](https://www.bing.com/search?q=%E5%A4%A7%E7%86%8A%E7%8C%AB&form=hpcapt&mkt=zh-cn)
 
-🔗 <a href="https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
+🔗 <a href="https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
 
-## 2026-12 月壁纸 (17 张)
+## 2026-12 月壁纸 (18 张)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+<div style="text-align: center;">
+<img src="https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="灵感闪耀的光芒" style="width: 100%; border-radius: 8px;">
+<p><strong>2026-12-18</strong> <a href="https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K</a></p>
+<p>灵感闪耀的光芒</p>
+</div>
 
 <div style="text-align: center;">
 <img src="https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="沿途皆是风景" style="width: 100%; border-radius: 8px;">
