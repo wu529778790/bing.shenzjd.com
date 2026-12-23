@@ -2,17 +2,23 @@
 
 ## 今日壁纸
 
-**披上璀璨灯饰** (2026-12-23)
+**圣诞节前夜** (2026-12-24)
 
-![披上璀璨灯饰](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![圣诞节前夜](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-[穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn)
+[圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)](https://www.bing.com/search?q=%E5%B9%B3%E5%AE%89%E5%A4%9C&form=hpcapt&mkt=zh-cn)
 
-🔗 <a href="https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
+🔗 <a href="https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
 
-## 2026-12 月壁纸 (22 张)
+## 2026-12 月壁纸 (23 张)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+<div style="text-align: center;">
+<img src="https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="披上璀璨灯饰" style="width: 100%; border-radius: 8px;">
+<p><strong>2026-12-23</strong> <a href="https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K</a></p>
+<p>披上璀璨灯饰</p>
+</div>
 
 <div style="text-align: center;">
 <img src="https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="最长之夜的金色光芒" style="width: 100%; border-radius: 8px;">
