@@ -2,17 +2,23 @@
 
 ## 今日壁纸
 
-**冰山诞生的地方** (2026-12-27)
+**砂岩上的雕刻** (2026-12-28)
 
-![冰山诞生的地方](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![砂岩上的雕刻](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-[北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)](https://www.bing.com/search?q=%E4%BC%8A%E5%8D%A2%E5%88%A9%E8%90%A8%E7%89%B9&form=hpcapt&mkt=zh-cn)
+[萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)](https://www.bing.com/search?q=%E4%B8%AD%E5%A4%AE%E9%82%A6%E7%93%9C%E5%BB%96%E5%B0%94%E5%A0%A1&form=hpcapt&mkt=zh-cn)
 
-🔗 <a href="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
+🔗 <a href="https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
 
-## 2026-12 月壁纸 (26 张)
+## 2026-12 月壁纸 (27 张)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+<div style="text-align: center;">
+<img src="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="冰山诞生的地方" style="width: 100%; border-radius: 8px;">
+<p><strong>2026-12-27</strong> <a href="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K</a></p>
+<p>冰山诞生的地方</p>
+</div>
 
 <div style="text-align: center;">
 <img src="https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="去户外透透气" style="width: 100%; border-radius: 8px;">
