@@ -2,17 +2,23 @@
 
 ## 今日壁纸
 
-**再见，2026！** (2026-12-31)
+**新年小憩** (2027-01-01)
 
-![再见，2026！](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![新年小憩](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-[跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)](https://www.bing.com/search?q=%E8%B7%A8%E5%B9%B4%E5%A4%9C&form=hpcapt&mkt=zh-cn)
+[在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)](https://www.bing.com/search?q=%E5%85%83%E6%97%A6&form=hpcapt&mkt=zh-cn)
 
-🔗 <a href="https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
+🔗 <a href="https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K 高清版本</a>
 
 ## 2026-12 月壁纸 (30 张)
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+
+<div style="text-align: center;">
+<img src="https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="再见，2026！" style="width: 100%; border-radius: 8px;">
+<p><strong>2026-12-31</strong> <a href="https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" target="_blank">下载 4K</a></p>
+<p>再见，2026！</p>
+</div>
 
 <div style="text-align: center;">
 <img src="https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" alt="云端堡垒" style="width: 100%; border-radius: 8px;">
@@ -192,7 +198,7 @@
 
 ## 历史归档
 
-[2026-12](./archives/2026-12.html) · [2026-11](./archives/2026-11.html) · [2026-10](./archives/2026-10.html) · [2026-09](./archives/2026-09.html) · [2026-08](./archives/2026-08.html) · [2026-07](./archives/2026-07.html) · [2026-06](./archives/2026-06.html) · [2026-05](./archives/2026-05.html) · [2026-04](./archives/2026-04.html) · [2026-03](./archives/2026-03.html) · [2026-02](./archives/2026-02.html) · [2026-01](./archives/2026-01.html) · [2025-12](./archives/2025-12.html) · [2025-11](./archives/2025-11.html) · [2025-10](./archives/2025-10.html) · [2025-09](./archives/2025-09.html) · [2025-08](./archives/2025-08.html) · [2025-07](./archives/2025-07.html) · [2025-02](./archives/2025-02.html)
+[2027-01](./archives/2027-01.html) · [2026-12](./archives/2026-12.html) · [2026-11](./archives/2026-11.html) · [2026-10](./archives/2026-10.html) · [2026-09](./archives/2026-09.html) · [2026-08](./archives/2026-08.html) · [2026-07](./archives/2026-07.html) · [2026-06](./archives/2026-06.html) · [2026-05](./archives/2026-05.html) · [2026-04](./archives/2026-04.html) · [2026-03](./archives/2026-03.html) · [2026-02](./archives/2026-02.html) · [2026-01](./archives/2026-01.html) · [2025-12](./archives/2025-12.html) · [2025-11](./archives/2025-11.html) · [2025-10](./archives/2025-10.html) · [2025-09](./archives/2025-09.html) · [2025-08](./archives/2025-08.html) · [2025-07](./archives/2025-07.html) · [2025-02](./archives/2025-02.html)
 
 ## 关于
 
